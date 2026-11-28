@@ -3,8 +3,8 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-TOKEN = os.environ["TELEGRAM_TOKEN"]
-CANAL = os.environ["TELEGRAM_CANAL"]
+TOKEN = os.environ["TELEGRAM_TOKEN"].strip()
+CANAL = os.environ["TELEGRAM_CANAL"].strip()
 
 
 def enviar(texto):
